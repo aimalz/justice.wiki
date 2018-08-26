@@ -1,0 +1,1 @@
+Space and time are continuous and interchangeable. x+0.1 is just x, shifted. But wavelength varies discontinuously in importance, so a model that produces w+0.1 is wholly incompatible with a model that produces w.
