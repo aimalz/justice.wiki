@@ -4,10 +4,40 @@
 
 As of 2018-09, use Python 3.6. Python 3.7 is incompatible with gpy and TensorFlow.
 
-## Packages
+## venv setup
+
+You probably want to work in a virtualenv. Example:
 
 ```sh
-pip install -U \
-  numpy \
-  tensorflow
+> python3 --version
+Python 3.6.6
+> python3 -m pip install -U virtualenv
+> python3 -m virtualenv ~/bin/venv3
+> source ~/bin/venv3/bin/activate
+(venv3) > python --version
+Python 3.6.6
+(venv3) > which python pip
+.../bin/venv3/bin/python
+.../bin/venv3/bin/pip
+```
+
+## Packages
+
+Install TensorFlow first since it is picky about the version of numpy,
+
+```sh
+pip install tensorflow
+```
+
+Then install these packages,
+
+```sh
+pip install ipython matplotlib jupyter scipy
+```
+
+Then these more expensive packages
+
+```sh
+pip install george
+pip install gpy
 ```
