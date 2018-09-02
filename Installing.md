@@ -41,3 +41,9 @@ Then these more expensive packages
 pip install george
 pip install gpy
 ```
+
+After installing Jupyter make sure the python3 kernel exists by running,
+
+```sh
+python -m ipykernel install --user
+```
