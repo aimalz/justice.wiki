@@ -38,6 +38,7 @@ pip install autopep8 ipython jupyter matplotlib pandas pytest scipy yapf corner
 Then these more expensive packages
 
 ```sh
+pip install astropy --no-deps
 pip install george
 pip install gpy
 ```
