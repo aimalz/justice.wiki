@@ -48,3 +48,8 @@ After installing Jupyter make sure the python3 kernel exists by running,
 ```sh
 python -m ipykernel install --user
 ```
+
+To download the paztronomer data (needed for some tests), run
+```
+python -m justice.datasets.download_data
+```
