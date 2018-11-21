@@ -32,7 +32,7 @@ pip install tensorflow
 Then install these packages,
 
 ```sh
-pip install autopep8 ipython jupyter matplotlib pandas pytest scipy yapf corner
+pip install autopep8 bcolz ipython jupyter matplotlib numexpr pandas pytest scipy yapf corner
 ```
 
 Then these more expensive packages
