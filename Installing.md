@@ -40,7 +40,7 @@ Then these more expensive packages
 ```sh
 pip install astropy --no-deps
 pip install george
-pip install gpy
+pip install gatspy
 ```
 
 After installing Jupyter make sure the python3 kernel exists by running,
